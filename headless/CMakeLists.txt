@@ -1,0 +1,2 @@
+add_executable(pvz_headless main.cpp)
+target_link_libraries(pvz_headless PRIVATE pvz_logic)
