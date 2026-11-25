@@ -6,21 +6,8 @@ Naam: <Ayoub Jaaouan>, studentnummer: <s0245219>
 
 ```mermaid
 classDiagram
-    direction TB
+    class World
+    class Entity
 
-    namespace Logic {
-        class Entity {
-            <<abstract>>
-            #x : float
-            #y : float
-            +update()* void
-            +isDead() bool
-        }
-        class World {
-            -entities : vector~unique_ptr~Entity~~
-            +tick() void
-        }
-    }
-
-    World "1" o-- "*" Entity : owns
+    World o-- Entity
 ```
