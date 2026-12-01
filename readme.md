@@ -9,5 +9,6 @@ classDiagram
     class World
     class Entity
 
-    World o-- Entity
+    Entity <|-- Sun
+    World *-- Entity
 ```
